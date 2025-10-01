@@ -1,0 +1,22 @@
+.nav-container {
+  background-color: #005962;
+  color: white;
+}
+/* Style the whole button */
+.profile-btn i {
+  background-color: #80808080;
+  color: #fff !important;
+  padding: 10px 12px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* Hover effect */
+.profile-btn:hover {
+  background-color: #80808080;
+  color: #fff !important;
+}
